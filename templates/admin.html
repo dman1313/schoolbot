@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Admin — Lead Dashboard | Sakura Kindergarten Bot</title>
+<style>
+  :root {
+    --bg: #0f0a1a;
+    --card: #1a1228;
+    --border: #2d1f4a;
+    --text: #e8e0f0;
+    --text-light: #9a8ab0;
+    --green: #34d399;
+    --gold: #fbbf24;
+    --pink: #f8b4c8;
+    --radius: 12px;
+  }
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans JP', sans-serif;
+    background: var(--bg);
+    color: var(--text);
+    padding: 24px;
+  }
+  h1 {
+    font-size: 24px;
+    font-weight: 800;
+    margin-bottom: 4px;
+  }
+  .subtitle {
+    color: var(--text-light);
+    margin-bottom: 24px;
+    font-size: 14px;
+  }
+  .stats {
+    display: flex;
+    gap: 16px;
+    margin-bottom: 24px;
+    flex-wrap: wrap;
+  }
+  .stat-card {
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    padding: 16px 24px;
+    min-width: 150px;
+  }
+  .stat-card .num {
+    font-size: 32px;
+    font-weight: 800;
+    color: var(--green);
+  }
+  .stat-card .label {
+    font-size: 12px;
+    color: var(--text-light);
+    margin-top: 2px;
+  }
+  .stat-card.pink .num { color: var(--pink); }
+
+  h2 {
+    font-size: 18px;
+    font-weight: 700;
+    margin: 24px 0 12px;
+  }
+  table {
+    width: 100%;
+    border-collapse: collapse;
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    overflow: hidden;
+    font-size: 13px;
+  }
+  th {
+    text-align: left;
+    padding: 12px 16px;
+    background: #1e1430;
+    color: var(--text-light);
+    font-weight: 600;
+    font-size: 11px;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+  }
+  td {
+    padding: 10px 16px;
+    border-top: 1px solid var(--border);
+    color: var(--text);
+  }
+  tr:hover td {
+    background: rgba(124, 58, 237, 0.05);
+  }
+
+  .intent-tag {
+    display: inline-block;
+    background: rgba(124, 58, 237, 0.15);
+    color: #a78bfa;
+    padding: 2px 10px;
+    border-radius: 12px;
+    font-size: 11px;
+    font-weight: 600;
+  }
+  .empty {
+    color: var(--text-light);
+    font-style: italic;
+    text-align: center;
+    padding: 40px;
+  }
+  a { color: var(--pink); text-decoration: none; }
+  .back-link {
+    display: inline-block;
+    margin-bottom: 16px;
+    font-size: 13px;
+    color: var(--text-light);
+  }
+</style>
+</head>
+<body>
+  <a href="/" class="back-link">← Back to Chat</a>
+  <h1>📊 Lead Dashboard</h1>
+  <p class="subtitle">Sakura International Kindergarten — AI Admissions Bot</p>
+
+  <div class="stats">
+    <div class="stat-card">
+      <div class="num">{{ lead_count }}</div>
+      <div class="label">Total Leads Captured</div>
+    </div>
+    <div class="stat-card pink">
+      <div class="num">{{ tour_count }}</div>
+      <div class="label">Tour Bookings</div>
+    </div>
+  </div>
+
+  <h2>📋 Captured Leads</h2>
+  {% if leads %}
+  <table>
+    <tr>
+      <th>Time</th>
+      <th>Message</th>
+      <th>Intent</th>
+      <th>Language</th>
+    </tr>
+    {% for l in leads %}
+    <tr>
+      <td>{{ l.timestamp[:16] }}</td>
+      <td>{{ l.message[:80] }}{% if l.message|length > 80 %}...{% endif %}</td>
+      <td><span class="intent-tag">{{ l.intent }}</span></td>
+      <td>{{ l.language }}</td>
+    </tr>
+    {% endfor %}
+  </table>
+  {% else %}
+  <div class="empty">No leads captured yet. Start a conversation!</div>
+  {% endif %}
+
+  <h2>📅 Tour Bookings</h2>
+  {% if tours %}
+  <table>
+    <tr>
+      <th>Time</th>
+      <th>Message</th>
+      <th>Language</th>
+    </tr>
+    {% for t in tours %}
+    <tr>
+      <td>{{ t.timestamp[:16] }}</td>
+      <td>{{ t.raw_input[:100] }}</td>
+      <td>{{ t.language }}</td>
+    </tr>
+    {% endfor %}
+  </table>
+  {% else %}
+  <div class="empty">No tour requests yet.</div>
+  {% endif %}
+
+</body>
+</html>

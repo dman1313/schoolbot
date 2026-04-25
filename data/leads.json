@@ -1,0 +1,9 @@
+[
+  {
+    "session": "anon",
+    "timestamp": "2026-04-25T14:23:23.159505",
+    "message": "How much is tuition?",
+    "intent": "tuition",
+    "language": "en"
+  }
+]

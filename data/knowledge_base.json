@@ -1,0 +1,126 @@
+{
+  "school": {
+    "name": "Sakura International Kindergarten",
+    "location": "Shibuya-ku, Tokyo",
+    "nearby_stations": "Ebisu (5 min walk), Hiroo (8 min walk)",
+    "ages": "2 to 6 years old",
+    "hours": "9:00 - 14:00 (extended care 7:30-18:00 available)",
+    "curriculum": "Bilingual English-Japanese, inquiry-based learning, Montessori-inspired",
+    "languages": "English (native teachers) + Japanese (bilingual staff)",
+    "class_size": "Max 18 students per class with 2 teachers",
+    "teacher_ratio": "1 native English teacher + 1 bilingual Japanese teacher per class",
+    "philosophy": "We nurture curious, confident, kind global citizens through play-based bilingual education."
+  },
+  "programs": [
+    {
+      "name": "Ladybug Class",
+      "age": "2 years old",
+      "days": "2-5 days/week",
+      "hours": "9:00-13:30",
+      "annual_tuition_5day": "¥1,200,000",
+      "description": "Gentle introduction to school life. Focus on social skills, sensory play, and first English exposure."
+    },
+    {
+      "name": "Butterfly Class",
+      "age": "3 years old",
+      "days": "5 days/week",
+      "hours": "9:00-14:00",
+      "annual_tuition": "¥1,440,000",
+      "description": "Structured bilingual learning. Phonics, numeracy, arts, PE, and Japanese culture studies."
+    },
+    {
+      "name": "Sunflower Class",
+      "age": "4 years old",
+      "days": "5 days/week",
+      "hours": "9:00-14:00",
+      "annual_tuition": "¥1,560,000",
+      "description": "Preparing for elementary school. Reading/writing in both languages, critical thinking, leadership."
+    },
+    {
+      "name": "Oak Class",
+      "age": "5-6 years old",
+      "days": "5 days/week",
+      "hours": "9:00-14:00",
+      "annual_tuition": "¥1,680,000",
+      "description": "Kindergarten graduation year. Advanced literacy, math, science exploration, graduation ceremony."
+    }
+  ],
+  "fees": {
+    "application_fee": "¥20,000 (non-refundable)",
+    "registration_fee": "¥150,000 (one-time, non-refundable)",
+    "annual_materials_fee": "¥60,000/year",
+    "extended_care": "¥550 per 30 minutes (7:30-9:00 and 14:00-18:00)",
+    "subsidy_info": "Tokyo-to certified school. Families may qualify for childcare subsidies up to ¥37,000/month. Contact your ward office for details.",
+    "payment_plans": "Annual (5% discount), semi-annual, or monthly installments available"
+  },
+  "admissions": {
+    "process_steps": [
+      "1. 📅 Book a school tour — come see our facilities and meet our teachers",
+      "2. 📝 Submit application form + ¥20,000 application fee",
+      "3. 👨‍👩‍👧 Parent-child interview (30 min, casual — in English or Japanese)",
+      "4. ✅ Receive admission decision within 1 week",
+      "5. 💳 Pay registration fee to secure your place"
+    ],
+    "timeline": "Applications accepted year-round. Main intake: April (Japanese academic year). Mid-year entry: contact us.",
+    "what_we_look_for": "No English required! We welcome all language backgrounds. We look for curiosity, social readiness, and family-school alignment.",
+    "interview_info": "Parents meet with the head teacher for 30 minutes. Children play with toys in the same room — we observe natural behavior. Conducted in English or Japanese, your choice.",
+    "waitlist": "Popular classes may have waitlists. Apply early! Contact us for current availability."
+  },
+  "faq": [
+    {
+      "q": "My child doesn't speak any English. Is that okay?",
+      "a": "Absolutely! Most of our children start with zero English. Children absorb language naturally through play, songs, and daily routines. Our bilingual Japanese teachers ensure every child feels supported."
+    },
+    {
+      "q": "Will my child lose their Japanese?",
+      "a": "No. We have a dedicated Japanese curriculum block each day (Japanese culture, stories, seasonal events). Our graduates enter Japanese elementary schools fully prepared."
+    },
+    {
+      "q": "What is the parent involvement level?",
+      "a": "Light! We have seasonal events (Sports Day, Festival, Graduation) and 2 parent-teacher conferences per year. No PTA dues or mandatory volunteering."
+    },
+    {
+      "q": "Do you provide lunch?",
+      "a": "We provide catered school lunch (Japanese-style bento, ¥400/meal). We accommodate allergies and dietary restrictions with advance notice."
+    },
+    {
+      "q": "What about nap time?",
+      "a": "Yes! All classes have a rest/nap period after lunch. Ladybug/Butterfly classes nap on futons. Older students have quiet rest time."
+    },
+    {
+      "q": "Is toilet training required?",
+      "a": "No, not for 2-3 year old classes. Our teachers support toilet training in partnership with parents. Older classes require toilet independence."
+    },
+    {
+      "q": "What happens after kindergarten?",
+      "a": "Our graduates go on to: Japanese public elementary schools, private elementary schools, international schools, or schools abroad. We provide transition support."
+    },
+    {
+      "q": "Can we visit before applying?",
+      "a": "Yes! We encourage all families to tour the school and observe a class. Contact us to book a tour."
+    },
+    {
+      "q": "What is the teacher retention rate?",
+      "a": "Our teachers stay an average of 4+ years. Low turnover means consistent, loving care for your child."
+    },
+    {
+      "q": "Do you support special needs?",
+      "a": "We welcome children with mild support needs. Please discuss during your tour so we can assess how best to support your child."
+    }
+  ],
+  "contact": {
+    "phone": "03-5485-1197",
+    "email": "admissions@sakura-kindergarten.tokyo",
+    "address": "1-5-14 Hiroo, Shibuya-ku, Tokyo 150-0012",
+    "office_hours": "Monday-Friday 9:00-17:00",
+    "social": {
+      "instagram": "@sakura_kindergarten_tokyo",
+      "facebook": "SakuraInternationalKindergarten"
+    }
+  },
+  "nearby_info": {
+    "nearest_station": "Ebisu Station (JR Yamanote Line) - 5 min walk",
+    "parking": "Limited parking available. Bicycle parking available.",
+    "bus_routes": "Toei Bus (Ebisu 01, 02, 03) - stop: Hiroo 1-chome"
+  }
+}
